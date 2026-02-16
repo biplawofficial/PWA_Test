@@ -1,0 +1,14 @@
+{
+  "name": "price-tracker-root",
+  "version": "1.0.0",
+  "description": "Root package to run both frontend and backend",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd Backend && npm start",
+    "frontend": "cd Frontend/price-tracker-frontend && npm run dev",
+    "install-all": "npm install && cd Backend && npm install && cd ../Frontend/price-tracker-frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
